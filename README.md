@@ -1,0 +1,1 @@
+# kida-fx-journal
